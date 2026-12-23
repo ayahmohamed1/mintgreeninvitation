@@ -80,13 +80,13 @@ export const INVITATION_DATA = {
   schedule: {
     headingEn: "THE ENGAGEMENT PARTY WILL TAKE PLACE AT:",
     timeDisplay: "3:00 PM",
-    dateDayName: "MONDAY",
-    dateDayNameAr: "الإثنين",
-    dateDayNumber: "2",
-    dateMonthYear: "NOVEMBER 2026",
-    dateMonthYearAr: "نوفمبر ٢٠٢٦",
-    // تاريخ ووقت الحفل لحساب العد التنازلي: 2 نوفمبر 2026 الساعة 3:00 عصراً
-    targetDateTime: "2026-11-02T15:00:00"
+    dateDayName: "SUNDAY",
+    dateDayNameAr: "الأحد",
+    dateDayNumber: "10",
+    dateMonthYear: "JANUARY 2027",
+    dateMonthYearAr: "يناير ٢٠٢٧",
+    // تاريخ ووقت الحفل لحساب العد التنازلي: 10 يناير 2027 الساعة 3:00 عصراً
+    targetDateTime: "2027-01-10T15:00:00"
   },
 
   // تفاصيل المكان وخريطة Google Maps
